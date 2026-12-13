@@ -2,9 +2,9 @@
 
 ### 📕 Latest Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [No Constant Competitive Ratio exists for Online Unit-Profit Knapsack with a Known Number of Items](https://rishit-dagli.github.io/unit-profit-knapsack/)
 - [Are There Limits to Language Modeling?](https://rishit-dagli.github.io/lm-limits/)
 - [How to Generate Hypotheses from Data?](https://rishit-dagli.github.io/induction/)
 - [Deriving a Generalized Kaiming Initialization](https://rishit-dagli.github.io/general-kaiming/)
 - [Geometry of Motion](https://rishit-dagli.github.io/geometry-of-motion/)
-- [Simulating Stuff](https://rishit-dagli.github.io/simulation/)
 <!-- BLOG-POST-LIST:END -->
